@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.hero {
+    height: 100vh;
+    background: #0e1d34;
+    background-image: url(../image/hero-bg.png);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.hov:hover {
+    transform: scale(1.05);
+    color: blue !important;
+
+}
+
+
+.section-action {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.671), rgba(0, 0, 0, 0.678)),
+        url(../image/cta-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* about */
+.ic {
+    font-size: 60px;
+    color: rgb(0, 0, 146);
+}
+
+i {
+    font-size: 45px;
+    padding-right: 15px;
+}
+
+/* slide */
+.section-slide {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.671), rgba(0, 0, 0, 0.678)),
+        url(../image/testimonials-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.h {
+    height: 400px;
+}
+
+.w {
+    width: 10%;
+}
+
+#btn-back-to-top {
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    z-index: 9999;
+}
+
+
+
+
+
+
+
+
+
+@media(max-width : 768px) {
+
+    .h {
+        height: 310px;
+    }
+
+    .text-big-oo {
+        font-size: 25px !important;
+    }
+
+    .text-big {
+        font-size: 20px !important;
+    }
+
+    .text-medium {
+        font-size: 16px !important;
+    }
+
+    .text-low {
+        font-size: 11px !important;
+    }
+
+    .width-medium {
+        width: 100% !important;
+    }
+}
+
+@media(max-width : 425px) {
+
+    .hero {
+        height: 180vh;
+    }
+
+    .h {
+        height: 240px;
+    }
+
+    .width-low {
+        width: 100% !important;
+    }
+
+    .foot {
+        display: none;
+    }
+}
